@@ -7,7 +7,7 @@
 * **Tema (Digit Terakhir NIM = 9):** Dua resource (`combine` stream untuk ringkasan/detail penulis & karya)
 
 ## Tautan Repository
-* **Folder Pertemuan 09:** `https://github.com/khflnss/pemrograman-bergerak/tree/9cdafd218606f89b754b6a7e94224be0063b5715/pertemuan-09`
+* **Folder Pertemuan 09:** `https://github.com/khflnss/pemrograman-bergerak/tree/5bd9a64f088cc94dcd0544058c6c4e8dd360a8b4/pertemuan-09`
 
 ## Ringkasan Arsitektur & Alur Reaktif
 Project ini merupakan kelanjutan dari aplikasi **BukuKu** pada Pertemuan 8 yang direfactor menjadi *reactive data pipeline* dengan batas lapisan yang jelas:
