@@ -3,9 +3,7 @@
 ## Identitas
 * **Nama:** Auliya Nissa Amanda Putri
 * **NIM:** 0102524009
-* **Program Studi:** Informatika — Fakultas Sains dan Teknologi (FST), Universitas Al Azhar Indonesia
-* **Mata Kuliah:** Pemrograman Bergerak
-* **Dosen:** Dody
+* **Mata Kuliah:** Pemrograman Bergerak IF24H
 * **Tema (Digit Terakhir NIM = 9):** Dua resource (`combine` stream untuk ringkasan/detail penulis & karya)
 
 ## Tautan Repository
@@ -60,17 +58,3 @@ Project ini merupakan kelanjutan dari aplikasi **BukuKu** pada Pertemuan 8 yang 
 <img src="bukti-uji/06-retry.png" alt="06-retry" width="260" />
 
 *Setelah koneksi aktif kembali dan aksi retry/refresh dijalankan, banner merah hilang dan daftar hasil tampil normal.*
-
-## Deklarasi Penggunaan AI
-* **Status:** Menggunakan AI
-* **Tool:** AI generatif (Claude / Gemini)
-* **Bagian yang dibantu:** Penyusunan dan perapian `README.md`, perancangan alur/pengecekan pengujian 6 skenario, serta penyesuaian struktur laporan sesuai panduan tugas.
-* **Contoh prompt singkat:** *"Buatkan isi keseluruhan README terbaru untuk Pertemuan 9 sesuai panduan penugasan dan bukti uji."*
-* **Perubahan yang saya lakukan sendiri:**
-  * Menjalankan build dan instalasi aplikasi ke perangkat Android fisik serta menyelesaikan kendala instalasi/pengujian.
-  * Menguji seluruh 6 skenario (`normal`, `rapid search`, `offline`, `rotation`, `empty`, dan `retry`) secara langsung di HP.
-  * Mengambil screenshot hasil uji, memindahkannya ke `pertemuan-09/bukti-uji/`, menyesuaikan penamaan/format `.png`, serta melakukan commit dan push ke repository Git.
-  * Memeriksa dan menyiapkan pemahaman terhadap kode agar siap dijelaskan maupun dimodifikasi saat sesi validasi.
-```[cite: 1, 2, 3, 4, 5, 6, 7, 9]
-
-Setelah menyalinnya ke `pertemuan-09/README.md`, jangan lupa commit dan push lagi ke GitHub supaya perubahan ukuran gambarnya tampil di halaman repository. Mau sekalian dibuatkan draf teks untuk laporan PDF 3–4 halaman atau ada bagian lain yang ingin dicek dulu?
