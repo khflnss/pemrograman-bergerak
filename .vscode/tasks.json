@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}/pertemuan-09/bukuku",
+    "env": {
+      "JAVA_HOME": "C:\\Program Files\\Android\\Android Studio\\jbr",
+      "ANDROID_HOME": "${env:LOCALAPPDATA}\\Android\\Sdk"
+    }
+  },
+  "tasks": [
+    {
+      "label": "Android: Run di HP",
+      "type": "shell",
+      "command": "& \"$env:ANDROID_HOME\\platform-tools\\adb.exe\" devices; .\\gradlew installDebug; if ($?) { & \"$env:ANDROID_HOME\\platform-tools\\adb.exe\" shell am start -n com.example.bukuku/.MainActivity }",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Cek HP terhubung",
+      "type": "shell",
+      "command": "& \"$env:ANDROID_HOME\\platform-tools\\adb.exe\" devices",
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Logcat (Ctrl+C untuk berhenti)",
+      "type": "shell",
+      "command": "& \"$env:ANDROID_HOME\\platform-tools\\adb.exe\" logcat -s BukuKu OkHttp AndroidRuntime",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
