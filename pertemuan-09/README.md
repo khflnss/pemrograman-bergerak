@@ -1,11 +1,5 @@
 # Tugas Pertemuan 09 — Reactive Data Pipeline (BukuKu)
 
-## Identitas
-* **Nama:** Auliya Nissa Amanda Putri
-* **NIM:** 0102524009
-* **Program Studi:** Informatika — Fakultas Sains dan Teknologi (FST), Universitas Al Azhar Indonesia
-* **Mata Kuliah:** Pemrograman Bergerak
-
 ## Tautan Repository
 * **Folder Pertemuan 09 (Branch Utama):** `https://github.com/khflnss/pemrograman-bergerak/tree/main/pertemuan-09` *(ganti `main` jika branch utama berbeda)*
 * **Riwayat Commit Pertemuan 09:** `https://github.com/khflnss/pemrograman-bergerak/commits/main/pertemuan-09`
